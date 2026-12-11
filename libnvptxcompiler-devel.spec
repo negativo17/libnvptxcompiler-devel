@@ -8,7 +8,7 @@
 
 Name:           %{real_name}-devel
 Epoch:          1
-Version:        13.5.37
+Version:        13.5.79
 Release:        1%{?dist}
 Summary:        CUDA nvptxcompiler
 License:        CUDA Toolkit
@@ -42,6 +42,9 @@ install -p -m 0644 -D include/nvPTXCompiler.h %{buildroot}%{_includedir}/nvPTXCo
 %{_includedir}/nvPTXCompiler.h
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.79-1
+- Update to 13.5.79.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.37-1
 - Update to 13.5.37.
 
